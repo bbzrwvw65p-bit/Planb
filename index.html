@@ -191,6 +191,42 @@ header .logo{cursor:pointer}
 .danger802{border:2px solid #d33;background:#2a0000;padding:8px 10px;margin:8px 0}.danger802 p{color:#ffd6d6;margin:0}
 .rd802,li.rd802 .link{color:#ff7b7b}.sc802 .row{gap:8px;margin:6px 0}
 .chips7 button.hasom::before{content:"–";display:inline-block;margin-right:6px;color:#d9a0a0}
+/* ===== 8.0.3 ===== */
+/* 2 · ✓ centrado */
+.ptnl .st{text-align:center}
+/* 4 · Botones de al menos 44 px */
+.ptnl .ac .link,.link.xs{min-height:44px}.qm{min-width:32px;min-height:32px}
+.nota803 .row{gap:8px}.inv803 summary{min-height:44px;display:flex;align-items:center}
+/* 3 · Letra grande: todo cabe de 320 a 430 px, también la barra de abajo */
+html.big body{padding-bottom:calc(128px + env(safe-area-inset-bottom))}
+html.big nav{flex-wrap:wrap;overflow-x:visible;row-gap:2px}
+html.big nav button,html.big nav button.on{flex:1 0 30%;min-width:0;min-height:48px;font-size:.66rem;padding:4px 0}
+html.big nav button span{white-space:normal;text-align:center;line-height:1.1}
+html.big main{padding-left:14px;padding-right:14px}
+html.big header{padding-left:12px;padding-right:12px;gap:8px}
+html.big .sos{padding:6px 8px;letter-spacing:1px;white-space:normal;max-width:9.5em;line-height:1.15}
+html.big #sub{max-width:30vw}@media (max-width:360px){html.big #sub{display:none}html.big .sos{flex:0 1 auto;min-width:44px;max-width:8.5em;letter-spacing:.5px;margin-left:auto}}
+html.big .row.sb{flex-wrap:wrap}html.big .two,html.big .three{grid-template-columns:1fr}
+html.big .bars li{grid-template-columns:6.5em 1fr auto}html.big .bars8 li button{grid-template-columns:6em 1fr auto}
+html.big .dl{grid-template-columns:1fr}html.big .dl dd{text-align:left}
+html.big .tbl td{white-space:normal}html.big .h2{letter-spacing:2px;overflow-wrap:anywhere}
+html.big .chips7 button{min-height:44px}
+html.big .btn{letter-spacing:1.6px;white-space:normal}html.big .gh{letter-spacing:1px;white-space:normal}
+html.big dialog{max-width:calc(100vw - 16px)}html.big #dlgb{overflow-wrap:anywhere}
+main,#v,section,.card,.form,dialog{min-width:0;overflow-wrap:break-word}
+/* 18 · Modo zombi: verde fósforo propio; el rojo de noche va aparte y se puede sumar */
+html.zombie{--tx:#8dffa6;--t2:#7be892;--mut:#62c97a;--card:#03140a;--ln:#134a23;--ln2:#22803d}
+html.zombie,html.zombie body,html.zombie header,html.zombie nav{background:#000;color:var(--tx)}
+html.zombie:not(.night) body::after{display:none}
+html.zombie body{text-shadow:0 0 2px rgba(120,255,150,.35)}
+html.zombie .btn,html.zombie .card.inv,html.zombie .gh.on,html.zombie .chips7 button.on,html.zombie .ml li.activa button,html.zombie .box.inv{background:#8dffa6;color:#000;border-color:#8dffa6;text-shadow:none}
+html.zombie .card.inv .k,html.zombie .card.inv .mut,html.zombie .ml li.activa .num,html.zombie .ml li.activa .st{color:#000}
+html.zombie input,html.zombie select,html.zombie textarea{color:var(--tx);border-color:#2f8f4a}
+html.zombie .sos{color:var(--tx);border-color:var(--tx)}html.zombie .logo{stroke:var(--tx)}
+html.zombie nav button{color:var(--mut)}html.zombie nav button.on{color:var(--tx)}html.zombie a,html.zombie .link,html.zombie .term{color:var(--tx)}
+html.zombie .radar .rv{stroke:var(--tx);fill:rgba(141,255,166,.12)}html.zombie .bar i{background:var(--tx)}html.zombie .zcard{border:1px dashed #2f8f4a}
+html.zombie .ml li.hecha .tt,html.zombie .ml li.hecha .st{color:var(--tx)}
+html.night.zombie body::after{background:#c00}
 </style></head><body>
 <a class="sr" href="#v">Saltar al contenido</a>
 <header><svg class="logo" role="img" aria-label="Plan B" viewBox="-1.5 -1.5 77 17" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="miter" stroke-linecap="square"><path d="M0 14V0H6.5L10 3.5V4L7 7H0"/><path transform="translate(14,0)" d="M0 0V11L3 14H9"/><path transform="translate(28,0)" d="M0 14L5 0L10 14M2.1 8.6H7.9"/><path transform="translate(42,0)" d="M0 14V0L10 14V0"/><path transform="translate(63,0)" d="M0 0H6.5L10 3V4L7 7H0M7 7L10 10V11L7 14H0V0"/></svg>
@@ -201,4 +237,4 @@ header .logo{cursor:pointer}
 <div id="toast" role="status" aria-live="polite" hidden></div>
 <dialog id="dlg" aria-labelledby="dlgb"><div id="dlgb"></div><div class="row" style="margin-top:14px"><button type="button" class="gh" id="dn">No</button><button type="button" class="btn" id="dy">Sí</button></div></dialog>
 <noscript><p style="padding:20px">Plan B necesita JavaScript activado.</p></noscript>
-<script src="content.js"></script><script src="content5.js"></script><script src="fichas.js"></script><script src="habil.js"></script><script src="rne.js"></script><script src="lib/qrcode.js"></script><script src="sync.js"></script><script src="app.js"></script><script src="app5.js"></script><script src="app6.js"></script><script src="pvgis7.js"></script><script src="content7.js"></script><script src="app7.js"></script><script src="content8.js"></script><script src="app8.js"></script><script src="content801.js"></script><script src="app801.js"></script><script src="content802.js"></script><script src="app802.js"></script></body></html>
+<script src="content.js"></script><script src="content5.js"></script><script src="fichas.js"></script><script src="habil.js"></script><script src="rne.js"></script><script src="lib/qrcode.js"></script><script src="sync.js"></script><script src="app.js"></script><script src="app5.js"></script><script src="app6.js"></script><script src="pvgis7.js"></script><script src="content7.js"></script><script src="app7.js"></script><script src="content8.js"></script><script src="app8.js"></script><script src="content801.js"></script><script src="app801.js"></script><script src="content802.js"></script><script src="app802.js"></script><script src="content803.js"></script><script src="app803.js"></script></body></html>

@@ -216,5 +216,4 @@ const dlCopy801=dlCopy;dlCopy=function(key){if(key!==BK802)return dlCopy801(key)
  shareFile({app:'planb',ver:x.de??x.ver??0,av:x.app||APPV,fecha:x.at,data:x.data},'planb-copia-antes-de-8.0.2-'+String(x.at||today()).slice(0,10)+'.json')};
 const updHtml801=updHtml;updHtml=function(){const h=updHtml801();if(!LS.getItem(BK802))return h;const b=` <button type="button" class="link" onclick="dlCopy('${BK802}')">antes de la 8.0.2</button>`;
  return /Copias en este móvil:/.test(h)?h.replace(/(Copias en este móvil:[\s\S]*?)(<\/p>)/,`$1${b}$2`):h.replace('</section>',`<p class="xs mut">Copias en este móvil:${b}</p></section>`)};
-
-boot();
+/* boot() pasa al final de app803.js (8.0.3) */
